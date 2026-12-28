@@ -25,8 +25,8 @@ void cmd_help(void) {
 }
 
 void cmd_update(void) {
-    print_msg("Checking GitHub release update...\n");
-    print_msg("TODO\n");
+    print_msg("Requesting update from Fedora host...\n");
+    serial_print("FETCH_RELEASE\n");
 }
 
 void run_command(const char *input) {
@@ -38,3 +38,18 @@ void run_command(const char *input) {
         print_msg("Unknown command. Type 'help'.\n");
     }
 }
+
+static inline void outb(unsigned short port, unsigned char val) {
+    __asm__ volatile ("outb %0, %1" : : "a"(val), "Nd"(port));
+}
+
+static void serial_putc(char c) {
+    outb(0x3F8, (unsigned char)c);
+}
+
+static void serial_print(const char *s) {
+    for (int i = 0; s[i] != '\0'; i++) {
+        serial_putc(s[i]);
+    }
+}
+
