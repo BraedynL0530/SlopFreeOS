@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b56c90e6-2a64-41e2-8dbf-739c310dcf0c" name="Changes" comment="fix types.h complete ports" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;BraedynL0530&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/BraedynL0530/SlopFreeOS.git&quot;,
+    &quot;accountId&quot;: &quot;de85653c-b2cd-42e2-95e6-f271d7a67936&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0034036706930414" />
+      <entry key="MS500" value="1.5668408871585693" />
+      <entry key="S2" value="3.9826583278140806" />
+      <entry key="S5" value="5.87951160441438" />
+      <entry key="S10" value="6.989058596522745" />
+      <entry key="S30" value="8.145941341481084" />
+      <entry key="S60" value="8.540328388394926" />
+      <entry key="M2" value="8.766559640624255" />
+      <entry key="M5" value="10.589713582550157" />
+      <entry key="M10" value="22.82137432891161" />
+      <entry key="M15" value="37.91185792723094" />
+      <entry key="M30" value="70.47372647856463" />
+      <entry key="H1" value="99.22290826924701" />
+      <entry key="H2" value="118.48275587779362" />
+      <entry key="H4" value="129.65327287612595" />
+      <entry key="D1" value="139.85529025520856" />
+      <entry key="W1" value="141.69141224964417" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="4.4355273324111907E-228" />
+      <entry key="S5" value="1.1449278087164327E-91" />
+      <entry key="S10" value="3.383678189066495E-46" />
+      <entry key="S30" value="6.968354082512359E-16" />
+      <entry key="S60" value="2.643250718978325E-8" />
+      <entry key="M2" value="1.71080060944743E-4" />
+      <entry key="M5" value="0.047728562662998505" />
+      <entry key="M10" value="0.3997046196055689" />
+      <entry key="M15" value="0.8448561856182378" />
+      <entry key="M30" value="1.8213369498422403" />
+      <entry key="H1" value="2.6931310416037992" />
+      <entry key="H2" value="3.280367133758604" />
+      <entry key="H4" value="3.6218702239351934" />
+      <entry key="D1" value="3.9342694596788657" />
+      <entry key="W1" value="3.9905413107305647" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.16796290250072687" />
+      <entry key="MS500" value="1.2414626280430423" />
+      <entry key="S2" value="3.8239726404732046" />
+      <entry key="S5" value="5.784421538853284" />
+      <entry key="S10" value="6.920616123057168" />
+      <entry key="S30" value="8.109108140985967" />
+      <entry key="S60" value="8.518725697151806" />
+      <entry key="M2" value="8.754950093676216" />
+      <entry key="M5" value="10.631224419941619" />
+      <entry key="M10" value="23.213379559583064" />
+      <entry key="M15" value="38.74779036794243" />
+      <entry key="M30" value="72.28649036180494" />
+      <entry key="H1" value="101.90993086362195" />
+      <entry key="H2" value="121.75945731341923" />
+      <entry key="H4" value="133.27313275297928" />
+      <entry key="D1" value="143.78919762279892" />
+      <entry key="W1" value="145.68190113764172" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3O5Jgx61iVm1DH5JjRJvQI4I5d1" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.air.settings&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/drivers" />
+      <recent name="$PROJECT_DIR$/cpu" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-a73a50669f77-05d4fc6e3bdb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.9005.85" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b56c90e6-2a64-41e2-8dbf-739c310dcf0c" name="Changes" comment="" />
+      <created>1798427611585</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798427611585</updated>
+      <workItem from="1798427612684" duration="4799000" />
+      <workItem from="1798439184803" duration="29000" />
+    </task>
+    <task id="LOCAL-00001" summary="skeleton cpu work">
+      <option name="closed" value="true" />
+      <created>1798428182509</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1798428182509</updated>
+    </task>
+    <task id="LOCAL-00002" summary="skeleton cpu work&#10;complete types.h">
+      <option name="closed" value="true" />
+      <created>1798428728947</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1798428728947</updated>
+    </task>
+    <task id="LOCAL-00003" summary="fix types.h complete ports">
+      <option name="closed" value="true" />
+      <created>1798430807456</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1798430807456</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName="Makefile" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="skeleton cpu work" />
+    <MESSAGE value="skeleton cpu work&#10;complete types.h" />
+    <MESSAGE value="fix types.h complete ports" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix types.h complete ports" />
+  </component>
+</project>
