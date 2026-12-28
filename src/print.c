@@ -19,28 +19,22 @@ void clear_screen(void)
 }
 
 void handle_next_line(void) {
-    for (int i = (int)(vgaBuffPos / 160) + (vgaBuffPos % 160); i < 80 + (vgaBuffPos % 160); i++)
-    {
-        vgaBuff[i] = 0;
-        vgaBuffPos += 2;
+    int remainder = vgaBuffPos % 160;
+    if (remainder != 0) {
+        vgaBuffPos += (160 - remainder);
+    } else {
+        vgaBuffPos += 160;
     }
 }
 
 void print_msg(char* msg)
 {
-    /*
-        Size of each VGA character = 16 bits
-        ASCII character = first 8 bits
-        Color of ASCII character = last 8 bits
 
-        For more information, please refer to https://en.wikipedia.org/wiki/VGA_text_mode
-    */
 
     int i = 0;
 
     while (msg[i] != '\0')
     {
-        // In case of next line, handle_next_line() is executed
         if (msg[i] == '\n')
         {
             handle_next_line();
